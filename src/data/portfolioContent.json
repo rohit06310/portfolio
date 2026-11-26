@@ -1,0 +1,529 @@
+{
+  "personal": {
+    "name": "Rohit K",
+    "shortName": "Rohit",
+    "monogram": "RK",
+    "role": "Backend Developer | AI/RAG & QA Automation Engineer",
+    "statusPill": "Currently building: Event-Driven Serverless Anomaly Detection & RAG Pipelines",
+    "isOpenToWork": true,
+    "statusBadge": "Open to Roles",
+    "headline": "Building scalable REST APIs, RAG AI pipelines, and event-driven serverless systems with automated test rigor.",
+    "subheadline": "Computer Science and Engineering graduate experienced in FastAPI, Python, FAISS vector search, AWS serverless pipelines, and Playwright end-to-end test automation.",
+    "about": "Backend developer experienced in building scalable REST APIs, RAG AI pipelines, and event-driven serverless systems using Python, FastAPI, PostgreSQL, FAISS, Docker, and AWS (Lambda, S3, API Gateway, DynamoDB, SNS). Skilled in JWT/OAuth2 authentication, automated secrets redaction, headless web crawling, LLM API integration, and GitHub Actions CI/CD. Solved 200+ DSA problems on LeetCode and HackerRank.",
+    "location": "Coimbatore, India",
+    "openToRelocate": true,
+    "email": "rohitk06102005@gmail.com",
+    "phone": "+91 63854 79625",
+    "github": "https://github.com/rohit06310",
+    "leetcode": "https://leetcode.com",
+    "neetcodeSubmissions": "https://github.com/rohit",
+    "linkedin": "https://linkedin.com/in/rohitk",
+    "avatarUrl": "",
+    "resumeUrl": "#contact"
+  },
+  "keyMetrics": [
+    {
+      "value": "4+",
+      "label": "Production Systems",
+      "subtext": "RAG, Serverless & Testing"
+    },
+    {
+      "value": "100+",
+      "label": "DSA Problems Solved",
+      "subtext": "LeetCode & HackerRank"
+    },
+    {
+      "value": "90+",
+      "label": "Automated Tests",
+      "subtext": "Playwright, Pytest & Postman"
+    },
+    {
+      "value": "100%",
+      "label": "Secrets Redacted",
+      "subtext": "Zero Raw Credentials Stored"
+    }
+  ],
+  "architecturePipeline": [
+    {
+      "step": "Web & S3 Log Ingest",
+      "detail": "Headless Playwright Crawler & Amazon S3 Uploads"
+    },
+    {
+      "step": "Secrets Redaction",
+      "detail": "VaultlessSecrets Masking (JWTs & AWS Access Keys)"
+    },
+    {
+      "step": "FastAPI / Lambda Gateway",
+      "detail": "RESTful APIs with JWT Auth, Pydantic & Swagger"
+    },
+    {
+      "step": "FAISS Vector Retrieval",
+      "detail": "Sentence-Transformers all-MiniLM-L6-v2 Embeddings"
+    },
+    {
+      "step": "Groq LLM Inference",
+      "detail": "Qwen 3.8 / LLM Anomaly Detection & RAG Grounding"
+    },
+    {
+      "step": "Alerts & Streaming",
+      "detail": "NDJSON Progress, DynamoDB & Amazon SNS Alerts"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "backend",
+      "title": "Backend & Scalable APIs",
+      "description": "Production RESTful APIs and server-side business logic using Python, FastAPI, Django, and Flask with Swagger/OpenAPI docs and JWT/OAuth2 security.",
+      "icon": "Terminal",
+      "highlights": [
+        "FastAPI & Uvicorn",
+        "Django & Flask",
+        "SQLAlchemy & Alembic",
+        "JWT & OAuth2 Security",
+        "RESTful API Architecture"
+      ]
+    },
+    {
+      "id": "genai",
+      "title": "GenAI & RAG Pipelines",
+      "description": "End-to-end RAG workflows combining headless Playwright web crawling, overlapping chunking, FAISS vector indexing, and Groq LLM grounded synthesis.",
+      "icon": "Sparkles",
+      "highlights": [
+        "FAISS Vector Store",
+        "Sentence-Transformers",
+        "Groq LLM API (Qwen)",
+        "Sliding-Window Chunking",
+        "Source URL Citations"
+      ]
+    },
+    {
+      "id": "serverless",
+      "title": "Serverless & Cloud Systems",
+      "description": "Event-driven serverless architectures on AWS (Mumbai) using S3 triggers, Lambda functions, API Gateway, DynamoDB persistence, and SNS notifications.",
+      "icon": "Database",
+      "highlights": [
+        "AWS Lambda & S3",
+        "Amazon API Gateway",
+        "DynamoDB Persistence",
+        "Amazon SNS Alerts",
+        "Automated Secrets Masking"
+      ]
+    },
+    {
+      "id": "qa",
+      "title": "QA Automation & Testing Rigor",
+      "description": "Scalable enterprise automation frameworks with Playwright and Pytest using Page Object Model (POM), data-driven testing, and GitHub Actions CI/CD pipelines.",
+      "icon": "Boxes",
+      "highlights": [
+        "Playwright & Pytest",
+        "Page Object Model (POM)",
+        "Cross-Browser Matrices",
+        "API Testing (Postman)",
+        "GitHub Actions CI/CD"
+      ]
+    }
+  ],
+  "skillsByCategory": [
+    {
+      "category": "Backend Engineering",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "Django",
+        "Flask",
+        "Uvicorn",
+        "RESTful APIs",
+        "Swagger / OpenAPI",
+        "SQLAlchemy",
+        "Alembic",
+        "Serverless Architecture"
+      ]
+    },
+    {
+      "category": "AI / GenAI & RAG",
+      "skills": [
+        "RAG Pipelines",
+        "FAISS",
+        "Sentence-Transformers",
+        "all-MiniLM-L6-v2",
+        "Groq LLM API",
+        "Qwen 3.8 Models",
+        "Sliding-Window Chunking",
+        "Semantic Search",
+        "Prompt Engineering",
+        "NDJSON Streaming"
+      ]
+    },
+    {
+      "category": "Cloud & Serverless",
+      "skills": [
+        "AWS Lambda",
+        "Amazon S3",
+        "Amazon API Gateway",
+        "Amazon DynamoDB",
+        "Amazon SNS",
+        "Docker",
+        "Render",
+        "Vercel",
+        "Git",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "category": "Security & Storage",
+      "skills": [
+        "JWT Authentication",
+        "OAuth2",
+        "Fernet Encryption",
+        "Secrets Detection & Redaction",
+        "PostgreSQL",
+        "MongoDB",
+        "Supabase",
+        "Password Hashing",
+        "CORS"
+      ]
+    },
+    {
+      "category": "QA Automation & Tooling",
+      "skills": [
+        "Playwright",
+        "Pytest",
+        "Page Object Model (POM)",
+        "Postman",
+        "BeautifulSoup",
+        "PyPDF",
+        "n8n Webhook Automation",
+        "Linux CLI",
+        "VS Code",
+        "Jira"
+      ]
+    },
+    {
+      "category": "Core Computer Science",
+      "skills": [
+        "Data Structures & Algorithms",
+        "Object-Oriented Programming (OOP)",
+        "DBMS & SQL",
+        "SDLC & STLC",
+        "Agile / Scrum",
+        "100+ Problems Solved"
+      ]
+    }
+  ],
+  "techStackMarquee": [
+    "Python",
+    "FastAPI",
+    "AWS Lambda",
+    "FAISS Vector DB",
+    "Groq LLM API",
+    "Playwright",
+    "PostgreSQL",
+    "Amazon DynamoDB",
+    "Pytest",
+    "Docker",
+    "GitHub Actions",
+    "Amazon S3"
+  ],
+  "featuredProjects": [
+    {
+      "id": "webmind-rag",
+      "number": "01",
+      "title": "WebMind — RAG-Powered Website Chatbot",
+      "category": "AI / GenAI & RAG",
+      "badge": "Qwen 3.8 / Groq LLM",
+      "badgeColor": "emerald",
+      "metrics": "Sub-250ms Retrieval · Sentence-Transformers · NDJSON Streaming",
+      "description": "Engineered an end-to-end Retrieval-Augmented Generation (RAG) backend pipeline that crawls target websites via headless Playwright, extracts clean text from HTML/PDF/JSON (BeautifulSoup, PyPDF), splits content into overlapping sliding-window chunks, generates embeddings using Sentence-Transformers (all-MiniLM-L6-v2), and indexes vectors in FAISS for low-latency semantic retrieval.",
+      "tech": [
+        "Python",
+        "FastAPI",
+        "Uvicorn",
+        "Playwright",
+        "BeautifulSoup",
+        "PyPDF",
+        "FAISS",
+        "Sentence-Transformers",
+        "Groq API",
+        "JWT",
+        "React"
+      ],
+      "github": "https://github.com/rohit06310/WebMind",
+      "liveDemo": null,
+      "highlights": [
+        "Engineered headless Playwright crawler with clean text extraction from HTML, PDF, and JSON using BeautifulSoup & PyPDF.",
+        "Implemented sliding-window chunking and dense vector indexing with FAISS and Sentence-Transformers (all-MiniLM-L6-v2).",
+        "Built FastAPI endpoints integrated with Groq LLM API (qwen/qwen3.8-27b) to synthesize context-grounded responses strictly with exact source URL citations, minimizing hallucinations compared to general LLMs.",
+        "Implemented JWT token authentication, multi-knowledge-base and conversation management APIs, and NDJSON streaming endpoints delivering real-time crawling and indexing progress to a React/TypeScript dashboard."
+      ],
+      "pipeline": [
+        { "stage": "Web Crawl", "desc": "Headless Playwright & BeautifulSoup extract HTML/PDF/JSON content" },
+        { "stage": "Sliding Chunks", "desc": "Splits text into overlapping semantic windows with metadata" },
+        { "stage": "Vector Embeddings", "desc": "Sentence-Transformers all-MiniLM-L6-v2 generates 384-dim vectors" },
+        { "stage": "FAISS Index", "desc": "In-memory FAISS vector indexing enables sub-10ms semantic retrieval" },
+        { "stage": "Groq LLM Synthesis", "desc": "Qwen 3.8-27b synthesizes grounded answer with exact URL citations" },
+        { "stage": "NDJSON Stream", "desc": "Real-time streaming progress updates delivered to client UI" }
+      ],
+      "architecture": {
+        "overview": "FastAPI ASGI backend hosting asynchronous Playwright crawl workers, an embedded FAISS similarity index, and Groq high-speed inference integration.",
+        "dataFlow": "Target URL submitted -> Playwright crawls pages and parses DOM/PDF text -> sliding window creates chunk overlaps -> Sentence-Transformers creates embeddings -> indexed in FAISS -> query retrieves top-K chunks -> Groq LLM streams grounded answer with source citations.",
+        "scalability": "Asynchronous crawling loop with concurrency controls; FAISS local index eliminates external database network hops; NDJSON streaming ensures responsive UI updates."
+      },
+      "decisions": [
+        {
+          "decision": "FAISS local index over cloud vector DB",
+          "reason": "Eliminates network latency, provides sub-10ms local similarity search, and guarantees zero external hosting dependency for document embeddings."
+        },
+        {
+          "decision": "Groq LPU (Qwen 3.8-27b) over standard cloud LLMs",
+          "reason": "Delivers 200+ tokens/second inference with near-instantaneous Time-to-First-Token, crucial for responsive streaming Q&A."
+        },
+        {
+          "decision": "Strict page context grounding with source citations",
+          "reason": "Enforces prompt guardrails preventing the LLM from synthesizing speculative answers outside crawled web context."
+        }
+      ]
+    },
+    {
+      "id": "logsentinel-serverless",
+      "number": "02",
+      "title": "LogSentinel — Event-Driven Serverless Anomaly Detection Pipeline",
+      "category": "Cloud & Serverless / AI",
+      "badge": "AWS Serverless (Mumbai)",
+      "badgeColor": "blue",
+      "metrics": "Event-Driven S3 → Lambda · DynamoDB Persistence · Amazon SNS Alerts",
+      "description": "Built and verified end-to-end on AWS (Mumbai) an event-driven log monitoring pipeline where Amazon S3 log uploads trigger a processor Lambda that sends sanitized logs to the Groq LLM API to detect anomalies (failed logins, unusual errors), persists analysis records with secrets_redacted counts in DynamoDB, and triggers Amazon SNS email alerts.",
+      "tech": [
+        "AWS Lambda",
+        "Amazon S3",
+        "Amazon API Gateway",
+        "Amazon DynamoDB",
+        "Amazon SNS",
+        "Python",
+        "Groq LLM API",
+        "FastAPI"
+      ],
+      "github": "https://github.com/rohit06310/Logsentinal",
+      "liveDemo": null,
+      "highlights": [
+        "Configured Amazon S3 ObjectCreated event notifications to trigger serverless Python Lambda functions upon log file uploads.",
+        "Integrated Groq LLM API to analyze structured log streams, detecting brute-force login anomalies and unusual error patterns.",
+        "Embedded the VaultlessSecrets redaction module directly into the processor Lambda so sensitive credentials are masked prior to external Groq API calls and database writes.",
+        "Exposed a public REST read API via Amazon API Gateway and a dedicated reader Lambda function to fetch saved analysis results from DynamoDB and power a monitoring dashboard."
+      ],
+      "pipeline": [
+        { "stage": "S3 Log Upload", "desc": "Log files uploaded to Amazon S3 bucket (ap-south-1 Mumbai)" },
+        { "stage": "Lambda Trigger", "desc": "S3 ObjectCreated event triggers processor Lambda automatically" },
+        { "stage": "Secrets Redaction", "desc": "VaultlessSecrets sanitizes JWTs, AWS keys & sensitive headers" },
+        { "stage": "Groq AI Anomaly", "desc": "LLM inspects sanitized log lines for brute-force and critical bugs" },
+        { "stage": "DynamoDB Store", "desc": "Persists diagnostic results, severity level & secrets_redacted count" },
+        { "stage": "SNS Email Alert", "desc": "Amazon SNS sends instant email alert to on-call engineer" }
+      ],
+      "architecture": {
+        "overview": "Fully serverless event-driven architecture built on AWS Lambda, Amazon S3, DynamoDB, API Gateway, and Amazon SNS.",
+        "dataFlow": "Raw logs uploaded to S3 bucket -> triggers processor Lambda -> logs sanitized in-memory -> Groq LLM analyzes anomaly signatures -> results saved to DynamoDB -> alerts pushed to SNS topic -> reader Lambda serves REST queries via API Gateway.",
+        "scalability": "100% serverless with zero idle server costs; automatically handles horizontal bursts with AWS Lambda concurrency and DynamoDB on-demand throughput."
+      },
+      "decisions": [
+        {
+          "decision": "Event-driven S3 triggers over polling worker daemon",
+          "reason": "Eliminates 24/7 compute costs, initiates processing within milliseconds of file upload, and scales seamlessly with burst log volume."
+        },
+        {
+          "decision": "In-memory secrets masking before Groq API dispatch",
+          "reason": "Prevents accidental transmission of sensitive tokens or infrastructure credentials to third-party AI endpoints."
+        }
+      ]
+    },
+    {
+      "id": "vaultless-secrets",
+      "number": "03",
+      "title": "VaultlessSecrets — Log Secrets Detection & Redaction Service",
+      "category": "Security & Microservices",
+      "badge": "100% Redaction Verified",
+      "badgeColor": "purple",
+      "metrics": "2/2 Injected Secrets Masked · Zero Raw DB Leaks · Precompiled Regex",
+      "description": "Initially built as a standalone FastAPI service featuring a /ingest endpoint and Swagger/OpenAPI docs, then refactored into modular detection rules (detectors.py) and a reusable redact() function deployed inside LogSentinel's Lambda. Scans log lines for sensitive patterns including three-part JWT tokens and AWS access key IDs, replacing matches with [REDACTED] placeholders and tracking secrets_redacted counts in DynamoDB.",
+      "tech": [
+        "Python",
+        "FastAPI",
+        "Swagger / OpenAPI",
+        "AWS Lambda",
+        "Amazon DynamoDB",
+        "Regex Heuristics",
+        "Security Engineering"
+      ],
+      "github": "https://github.com/rohit06310/vaultserver",
+      "liveDemo": null,
+      "highlights": [
+        "Built standalone FastAPI service featuring an /ingest endpoint with interactive Swagger / OpenAPI documentation.",
+        "Refactored detection engine into modular detectors.py with precompiled regex patterns and reusable redact() utility for AWS Lambda.",
+        "Scans log lines for sensitive signatures: three-part JWT tokens, AWS Access Key IDs (AKIA...), and Authorization headers.",
+        "Validated with synthetic credential payloads: 2 of 2 injected secrets were redacted before Groq inference with zero raw secrets persisted in DynamoDB."
+      ],
+      "pipeline": [
+        { "stage": "Log Stream", "desc": "Log line received via FastAPI /ingest or serverless Lambda call" },
+        { "stage": "Pattern Scanner", "desc": "Precompiled regex rules evaluate token signatures & entropy" },
+        { "stage": "Token Masking", "desc": "Replaces JWT strings and AWS key IDs with [REDACTED] placeholder" },
+        { "stage": "Metric Counter", "desc": "Counts number of redacted credentials per execution run" },
+        { "stage": "Sanitized Output", "desc": "Returns clean payload safe for AI inference and persistent storage" }
+      ],
+      "architecture": {
+        "overview": "Lightweight, zero-dependency Python security module deployable as a standalone FastAPI microservice or embedded Lambda utility.",
+        "dataFlow": "Input text buffer -> regex pattern evaluators -> replacement string transformation -> telemetry metrics tracking -> sanitized text return.",
+        "scalability": "Sub-millisecond per-line execution latency with negligible memory overhead, enabling processing of high-volume log streams."
+      },
+      "decisions": [
+        {
+          "decision": "Zero-dependency pure Python regex module for Lambda embedding",
+          "reason": "Ensures minimal deployment package size (<50KB), near-zero cold-start overhead, and effortless portability between FastAPI and AWS Lambda."
+        },
+        {
+          "decision": "Explicit [REDACTED] string placeholders",
+          "reason": "Preserves log structure and character context for debugging while completely obfuscating the underlying secret values."
+        }
+      ]
+    },
+    {
+      "id": "e2e-testing-framework",
+      "number": "04",
+      "title": "Scalable E2E Automation Testing Framework",
+      "category": "QA Automation & Testing",
+      "badge": "50+ Cross-Browser Tests",
+      "badgeColor": "amber",
+      "metrics": "Chromium, Firefox, WebKit · Page Object Model · Parallel CI/CD",
+      "description": "Architected an enterprise-style framework covering Login, Dashboard, User Management, Search, and Reports, with a reusable Page Object Model (POM), custom locators, and visual snapshot testing. Designed CSV-driven data tests executing 50+ localized variations across Chromium, Firefox, and WebKit, with GitHub Actions pipelines publishing HTML reports and failure screenshots.",
+      "tech": [
+        "Playwright",
+        "Pytest",
+        "Python",
+        "Page Object Model (POM)",
+        "GitHub Actions",
+        "CI/CD",
+        "Cross-Browser Testing"
+      ],
+      "github": "https://github.com/rohit",
+      "liveDemo": null,
+      "highlights": [
+        "Architected an enterprise-style framework covering Login, Dashboard, User Management, Search, and Reports with reusable POM and custom locators.",
+        "Designed CSV-driven data tests executing 50+ localized variations across Chromium, Firefox, and WebKit.",
+        "Built GitHub Actions pipelines (YAML workflows) triggered on push and pull requests with parallel cross-browser test jobs.",
+        "Configured automated HTML reports with failure screenshots and execution traces published directly as build artifacts."
+      ],
+      "pipeline": [
+        { "stage": "Trigger", "desc": "GitHub Actions workflow initiates on code push or PR creation" },
+        { "stage": "Matrix Spawn", "desc": "Spawns parallel test runner containers across Chromium, Firefox & WebKit" },
+        { "stage": "POM Execution", "desc": "Pytest executes data-driven test scenarios using Page Object classes" },
+        { "stage": "Failure Capture", "desc": "Captures DOM snapshots, failure screenshots, and execution traces" },
+        { "stage": "HTML Report", "desc": "Compiles comprehensive test results report with pass/fail breakdown" },
+        { "stage": "Artifact Publish", "desc": "Publishes report artifact to GitHub Actions summary page" }
+      ],
+      "architecture": {
+        "overview": "End-to-end testing platform built on Playwright Python and Pytest, containerized and executed in parallel within GitHub Actions CI/CD.",
+        "dataFlow": "CI trigger -> matrix container init -> CSV data ingestion -> browser context creation -> POM page actions -> assertion evaluations -> screenshot/trace capture -> report generation.",
+        "scalability": "Parallel multi-browser runners reduce full regression suite execution time from hours to minutes."
+      },
+      "decisions": [
+        {
+          "decision": "Page Object Model (POM) pattern",
+          "reason": "Decouples test assertions from UI selector implementations, dramatically reducing test maintenance when UI layouts change."
+        },
+        {
+          "decision": "Playwright over legacy Selenium WebDriver",
+          "reason": "Native auto-waiting mechanisms eliminate flaky sleeps, and built-in parallel browser orchestration executes tests 3x faster."
+        }
+      ]
+    }
+  ],
+  "archivedProjects": [
+    {
+      "title": "Support Ticket Management and Automation System",
+      "tech": ["n8n", "PostgreSQL", "REST API", "Postman", "SMTP"],
+      "description": "Built REST API endpoints for ticket creation, retrieval, updates, deletion, and comment management. Automated 30-minute SLA monitoring via n8n to flag overdue tickets, send email notifications, and handle high-priority ticket assignments. Designed a relational PostgreSQL database and validated behavior with Postman.",
+      "github": "https://github.com/rohit"
+    },
+    {
+      "title": "SIET Hub Portal Testing",
+      "tech": ["Python", "Playwright", "GitHub Actions", "Jira"],
+      "description": "Performed comprehensive manual testing and documented defects in structured Excel reports. Managed defects across the Jira bug tracking lifecycle. Automated critical high-risk user flows into a Playwright regression suite in Python and integrated into GitHub Actions CI/CD to trigger automatically on new API deployments.",
+      "github": "https://github.com/rohit"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Python Developer Intern",
+      "company": "Cybernaut",
+      "period": "Feb 2025 – May 2025",
+      "type": "Remote Internship",
+      "location": "Remote",
+      "highlights": [
+        "Developed and maintained scalable backend REST APIs and server-side business logic using Python, Django, and FastAPI.",
+        "Built structured Postman collections and automated API validation workflows to verify request/response payloads, status codes, and edge cases.",
+        "Collaborated with engineering teams in Agile sprints to debug backend endpoints, optimize database queries, and integrate CI/CD checks via GitHub Actions."
+      ]
+    },
+    {
+      "role": "QA Automation Trainee",
+      "company": "Cybernaut (Training Program)",
+      "period": "Feb 2025 – May 2025",
+      "type": "Training Program",
+      "location": "Remote",
+      "highlights": [
+        "Designed and executed 60+ manual test cases based on structured business requirements and sprint goals.",
+        "Built a Playwright-Python automation suite using Page Object Model (POM), increasing regression testing efficiency by 25%.",
+        "Developed data-driven test scripts using Pytest fixtures and assertions to validate complex edge cases.",
+        "Managed API testing with Postman, validating request-response payload structures and logging defects."
+      ]
+    }
+  ],
+  "education": {
+    "degree": "Bachelor of Engineering in Computer Science and Engineering",
+    "college": "Sri Shakthi Institute of Engineering and Technology",
+    "location": "Coimbatore, India",
+    "year": "2023 – 2027",
+    "cgpa": "8.1 / 10",
+    "honors": "NPTEL Python for Data Science, Elite Certification — IIT Madras (March 2025)"
+  },
+  "certifications": [
+    {
+      "title": "NPTEL Python for Data Science (Elite Certification)",
+      "issuer": "IIT Madras",
+      "year": "March 2025",
+      "badge": "Elite Certification",
+      "detail": "Rigorous academic examination covering Python programming, data structures, scientific computing, and algorithmic data science methodologies."
+    },
+    {
+      "title": "Career Essentials in Generative AI",
+      "issuer": "Microsoft & LinkedIn",
+      "year": "Jan 2026",
+      "badge": "Verified Credential",
+      "detail": "Core foundation in LLM architectures, generative AI application design, prompt engineering strategies, and responsible AI implementation."
+    },
+    {
+      "title": "Python Developer Certification",
+      "issuer": "Professional Certification",
+      "year": "March 2025",
+      "badge": "Certified Developer",
+      "detail": "Verified proficiency in modern Python backend development, OOP design patterns, RESTful APIs, and asynchronous programming."
+    },
+    {
+      "title": "Automation in Software Testing",
+      "issuer": "Great Learning",
+      "year": "2025",
+      "badge": "QA Automation",
+      "detail": "Comprehensive training in automated test design, web driver orchestration, test framework architecture, and defect reporting."
+    }
+  ],
+  "problemSolving": {
+    "leetcodeSolved": "200+",
+    "primaryLanguages": ["Python", "JavaScript", "SQL"],
+    "focusAreas": [
+      "Arrays & Hashing",
+      "Graphs & BFS/DFS",
+      "Dynamic Programming",
+      "Algorithms & Sorting",
+      "Two Pointers & Sliding Window"
+    ],
+    "leetcodeUrl": "https://leetcode.com",
+    "solutionsRepoUrl": "https://github.com/rohit"
+  }
+}
