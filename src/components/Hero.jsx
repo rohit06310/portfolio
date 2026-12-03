@@ -66,12 +66,11 @@ export default function Hero() {
             </a>
 
             <a
-              href={personal.resumeUrl}
-              download="Rohit_K_Resume.pdf"
+              href="#resumes"
               className="btn btn-secondary"
             >
               <Download className="h-4 w-4" aria-hidden="true" />
-              <span>Download CV</span>
+              <span>Role Resumes</span>
             </a>
 
             <div className="flex items-center gap-2 ml-1">

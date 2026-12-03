@@ -31,7 +31,7 @@ export default function Navbar() {
     { name: 'Featured Systems', href: '#projects' },
     { name: 'Skills', href: '#skills' },
     { name: 'Experience', href: '#experience' },
-    { name: 'Problem Solving', href: '#problem-solving' },
+    { name: 'Resumes', href: '#resumes' },
     { name: 'Contact', href: '#contact' },
   ];
 

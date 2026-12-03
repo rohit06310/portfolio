@@ -38,7 +38,8 @@ export const portfolioData = {
   experience: rawData.experience || [],
   education: rawData.education || {},
   certifications: rawData.certifications || [],
-  problemSolving: rawData.problemSolving || {}
+  problemSolving: rawData.problemSolving || {},
+  resumes: rawData.resumes || []
 };
 
 export default portfolioData;
