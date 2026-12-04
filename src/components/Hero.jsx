@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { ArrowDown, Download, ExternalLink, MapPin, CheckCircle, Sparkles } from 'lucide-react';
+import { ArrowDown, MapPin } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './Icons';
+import ResumeSelector from './ResumeSelector';
 import { portfolioData } from '../data/portfolioData';
 
 export default function Hero() {
@@ -9,7 +10,12 @@ export default function Hero() {
 
   return (
     <section className="relative overflow-hidden pt-10 pb-16 md:pt-16 md:pb-20">
-      <div className="wrap grid items-center gap-10 lg:grid-cols-[1.25fr_auto] lg:gap-14">
+      {/* Subtle top ambient glow */}
+      <div
+        className="pointer-events-none absolute inset-x-0 top-0 h-[420px] bg-[radial-gradient(ellipse_at_top,var(--color-glow),transparent_65%)]"
+        aria-hidden="true"
+      />
+      <div className="wrap relative grid items-center gap-10 lg:grid-cols-[1.35fr_auto] lg:gap-14">
         {/* Left Column: Text & CTAs */}
         <div>
           {/* Status Pill */}
@@ -28,7 +34,7 @@ export default function Hero() {
           </p>
 
           {/* Main Title / Name */}
-          <h1 className="mt-2 mb-4 font-serif text-[clamp(2.4rem,5.5vw,4.2rem)] font-medium leading-[1.08] tracking-[-0.03em] text-ink">
+          <h1 className="mt-2 mb-4 font-display text-[clamp(2.5rem,5.5vw,4.35rem)] font-bold leading-[1.06] tracking-[-0.035em] text-ink">
             {personal.name}
           </h1>
 
@@ -51,7 +57,7 @@ export default function Hero() {
           {/* Quick Technical Badges */}
           <div className="mt-6 flex flex-wrap items-center gap-2">
             <span className="text-xs font-mono font-semibold text-slate uppercase mr-1">Focus:</span>
-            {['FastAPI & Python', 'RAG & FAISS', 'AWS Serverless', 'Playwright & Pytest', 'PostgreSQL & DynamoDB'].map((tech) => (
+            {['FastAPI & Python', 'RAG & FAISS', 'Django', 'Playwright & Pytest', 'PostgreSQL & DynamoDB'].map((tech) => (
               <span key={tech} className="tech-badge">
                 {tech}
               </span>
@@ -63,14 +69,6 @@ export default function Hero() {
             <a href="#projects" className="btn btn-primary shadow-sm">
               <span>Explore Featured Systems</span>
               <ArrowDown className="h-4 w-4" aria-hidden="true" />
-            </a>
-
-            <a
-              href="#resumes"
-              className="btn btn-secondary"
-            >
-              <Download className="h-4 w-4" aria-hidden="true" />
-              <span>Role Resumes</span>
             </a>
 
             <div className="flex items-center gap-2 ml-1">
@@ -110,41 +108,80 @@ export default function Hero() {
               )}
             </div>
           </div>
+
+          {/* Role-Specific Resumes */}
+          <ResumeSelector className="mt-7" />
         </div>
 
-        {/* Right Column: High-Craft Portrait & System Status Card */}
-        <div className="relative w-full max-w-[280px] sm:max-w-[310px] justify-self-center lg:justify-self-end">
-          <div className="glass-card overflow-hidden p-2.5">
-            <div className="relative aspect-[4/5] w-full overflow-hidden rounded-md bg-wash border border-rule">
-              {!imgError && personal.avatarUrl ? (
+        {/* Right Column: Portrait or Engineering Profile Card */}
+        <div className="relative w-full max-w-[300px] sm:max-w-[320px] justify-self-center lg:justify-self-end">
+          <div className="glass-card overflow-hidden p-3">
+            {!imgError && personal.avatarUrl ? (
+              <div className="relative aspect-[4/5] w-full overflow-hidden rounded-md bg-wash border border-rule">
                 <img
                   src={personal.avatarUrl}
                   alt={`Portrait of ${personal.name}`}
                   onError={() => setImgError(true)}
                   className="h-full w-full object-cover transition-transform duration-300 hover:scale-[1.02]"
                 />
-              ) : (
-                <div className="flex h-full w-full flex-col items-center justify-center bg-wash p-6 text-center">
-                  <div className="flex h-20 w-20 items-center justify-center rounded-2xl bg-pine/15 text-pine font-mono text-3xl font-bold">
-                    {personal.monogram}
+                <div className="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between rounded-md bg-panel/95 backdrop-blur-sm px-3 py-2 border border-rule text-xs shadow-sm">
+                  <div className="flex items-center gap-2">
+                    <span className="pulse-dot" aria-hidden="true" />
+                    <span className="font-semibold text-ink">Open to Roles</span>
                   </div>
-                  <span className="mt-3 font-serif text-lg font-medium text-ink">{personal.name}</span>
-                  <span className="mt-1 text-xs text-slate">{personal.location}</span>
+                  <span className="text-[0.7rem] font-mono text-slate uppercase">Full-Time / Remote</span>
                 </div>
-              )}
-
-              {/* Status Overlay Badge */}
-              <div className="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between rounded-md bg-panel/95 backdrop-blur-sm px-3 py-2 border border-rule text-xs shadow-sm">
-                <div className="flex items-center gap-2">
-                  <span className="pulse-dot" aria-hidden="true" />
-                  <span className="font-semibold text-ink">Open to Roles</span>
-                </div>
-                <span className="text-[0.7rem] font-mono text-slate uppercase">Full-Time / Remote</span>
               </div>
-            </div>
+            ) : (
+              <div className="flex flex-col justify-between rounded-md bg-wash/80 border border-rule p-5">
+                <div className="flex items-center justify-between border-b border-rule pb-4">
+                  <div className="flex items-center gap-3">
+                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-pine/15 text-pine font-mono text-lg font-bold border border-pine/25">
+                      {personal.monogram}
+                    </div>
+                    <div>
+                      <div className="font-display text-base font-bold text-ink leading-tight">
+                        {personal.name}
+                      </div>
+                      <div className="text-[0.75rem] font-mono text-slate mt-0.5">
+                        B.E. CSE · 8.1 CGPA
+                      </div>
+                    </div>
+                  </div>
+                  <span className="pulse-dot" aria-hidden="true" />
+                </div>
+
+                <div className="my-4 space-y-2.5 font-mono text-xs">
+                  <div className="flex items-center justify-between text-slate">
+                    <span>Tracks</span>
+                    <span className="text-ink font-semibold">Backend · AI · QA</span>
+                  </div>
+                  <div className="flex items-center justify-between text-slate">
+                    <span>Primary</span>
+                    <span className="text-ink font-semibold">Python · FastAPI</span>
+                  </div>
+                  <div className="flex items-center justify-between text-slate">
+                    <span>Backend</span>
+                    <span className="text-ink font-semibold">Django  </span>
+                  </div>
+                  <div className="flex items-center justify-between text-slate">
+                    <span>Testing</span>
+                    <span className="text-ink font-semibold">Playwright · Pytest</span>
+                  </div>
+                </div>
+
+                <div className="flex items-center justify-between rounded-md bg-panel px-3 py-2 border border-rule text-xs">
+                  <div className="flex items-center gap-2">
+                    <span className="pulse-dot" aria-hidden="true" />
+                    <span className="font-semibold text-ink">Open to Roles</span>
+                  </div>
+                  <span className="text-[0.68rem] font-mono text-slate uppercase">Full-Time / Remote</span>
+                </div>
+              </div>
+            )}
 
             {/* Sub-card metadata */}
-            <div className="mt-3 px-1 py-1 flex items-center justify-between text-xs text-slate font-mono">
+            <div className="mt-3 px-1 py-0.5 flex items-center justify-between text-xs text-slate font-mono">
               <span className="flex items-center gap-1">
                 <MapPin className="h-3 w-3 text-pine" />
                 {personal.location}

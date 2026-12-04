@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Check, Copy, Mail, Phone, MapPin, ArrowUp, ExternalLink } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './Icons';
+import ResumeSelector from './ResumeSelector';
 import { portfolioData } from '../data/portfolioData';
 
 export default function Footer() {
@@ -29,13 +30,13 @@ export default function Footer() {
             <span>Available for Full-Time Roles & Opportunities</span>
           </div>
 
-          <h2 className="m-0 font-serif text-[clamp(2.2rem,4.5vw,3.5rem)] font-medium leading-[1.12] tracking-[-0.03em] text-ink">
-            Looking for a high-impact Backend & AI engineer?
+          <h2 className="m-0 font-display text-[clamp(2.1rem,4.5vw,3.35rem)] font-bold leading-[1.1] tracking-[-0.03em] text-ink">
+            Looking for a Backend, AI, or QA Automation engineer?
           </h2>
 
           <p className="mt-5 mb-0 text-base sm:text-lg leading-relaxed text-slate max-w-[40rem]">
             Currently based in {personal.location}{' '}
-            {personal.openToRelocate ? 'and open to relocation.' : '.'} Let's discuss backend architecture, AI application teams, and technical engineering opportunities.
+            {personal.openToRelocate ? 'and open to relocation.' : '.'} Let's discuss backend architecture, AI/RAG systems, and QA automation engineering roles.
           </p>
 
           {/* Action CTAs */}
@@ -67,6 +68,9 @@ export default function Footer() {
               <span>Send Direct Email</span>
             </a>
           </div>
+
+          {/* Role-Specific Resumes */}
+          <ResumeSelector className="mt-7" />
 
           {/* Quick Contact Details */}
           <div className="mt-8 pt-6 border-t border-rule/70 flex flex-wrap gap-x-8 gap-y-3 text-xs sm:text-sm font-mono text-slate">

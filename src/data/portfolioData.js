@@ -22,12 +22,13 @@ export const portfolioData = {
     email: rawData.personal?.email || "rohitk06102005@gmail.com",
     phone: rawData.personal?.phone || "+91 63854 79625",
     github: rawData.personal?.github || "https://github.com/rohit06310",
-    leetcode: rawData.personal?.leetcode || "https://leetcode.com",
-    neetcodeSubmissions: rawData.personal?.neetcodeSubmissions || "https://github.com/rohit",
-    linkedin: rawData.personal?.linkedin || "https://linkedin.com/in/rohitk",
+    leetcode: rawData.personal?.leetcode || "https://leetcode.com/u/Rohitvishal/",
+    hackerrank: rawData.personal?.hackerrank || "https://www.hackerrank.com/profile/rohitk06102005",
+    linkedin: rawData.personal?.linkedin || "https://www.linkedin.com/in/rohit-k-a980a8391",
     avatarUrl: rawData.personal?.avatarUrl || "",
     resumeUrl: rawData.personal?.resumeUrl || "#contact"
   },
+  resumes: rawData.resumes || [],
   keyMetrics: rawData.keyMetrics || [],
   architecturePipeline: rawData.architecturePipeline || [],
   competencies: rawData.competencies || [],
@@ -38,8 +39,7 @@ export const portfolioData = {
   experience: rawData.experience || [],
   education: rawData.education || {},
   certifications: rawData.certifications || [],
-  problemSolving: rawData.problemSolving || {},
-  resumes: rawData.resumes || []
+  problemSolving: rawData.problemSolving || {}
 };
 
 export default portfolioData;

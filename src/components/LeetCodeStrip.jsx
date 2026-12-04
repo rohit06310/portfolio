@@ -15,7 +15,7 @@ export default function LeetCodeStrip() {
     'Dynamic Programming'
   ];
   const leetcodeUrl = problemSolving?.leetcodeUrl || personal.leetcode;
-  const solutionsRepoUrl = problemSolving?.solutionsRepoUrl || personal.neetcodeSubmissions;
+  const solutionsRepoUrl = problemSolving?.solutionsRepoUrl || personal.hackerrank;
 
   return (
     <section id="problem-solving" className="wrap py-16 md:py-24" aria-label="Algorithmic Problem Solving">
@@ -64,7 +64,7 @@ export default function LeetCodeStrip() {
                   className="btn btn-secondary"
                 >
                   <Code2 className="h-4 w-4 text-pine" />
-                  <span>NeetCode Solutions Repo</span>
+                  <span>Hackerrank Solutions Repo</span>
                   <ExternalLink className="h-3.5 w-3.5" />
                 </a>
               )}

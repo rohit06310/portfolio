@@ -3,24 +3,38 @@
     "name": "Rohit K",
     "shortName": "Rohit",
     "monogram": "RK",
-    "role": "Backend Developer | AI/RAG & QA Automation Engineer",
+    "role": "AI Fullstack /  Backend  Engineer",
     "statusPill": "Currently building: Event-Driven Serverless Anomaly Detection & RAG Pipelines",
     "isOpenToWork": true,
     "statusBadge": "Open to Roles",
     "headline": "Building scalable REST APIs, RAG AI pipelines, and event-driven serverless systems with automated test rigor.",
-    "subheadline": "Computer Science and Engineering graduate experienced in FastAPI, Python, FAISS vector search, AWS serverless pipelines, and Playwright end-to-end test automation.",
-    "about": "Backend developer experienced in building scalable REST APIs, RAG AI pipelines, and event-driven serverless systems using Python, FastAPI, PostgreSQL, FAISS, Docker, and AWS (Lambda, S3, API Gateway, DynamoDB, SNS). Skilled in JWT/OAuth2 authentication, automated secrets redaction, headless web crawling, LLM API integration, and GitHub Actions CI/CD. Solved 200+ DSA problems on LeetCode and HackerRank.",
+    "subheadline": "B.E. CSE engineer crafting high-throughput FastAPI backends, FAISS vector search workflows, AWS serverless pipelines, and Playwright E2E test suites.",
+    "about": "Focused on production reliability, JWT/OAuth2 security, automated secrets redaction, and GitHub Actions CI/CD—backed by 150+ DSA problems solved on LeetCode and HackerRank.",
     "location": "Coimbatore, India",
     "openToRelocate": true,
     "email": "rohitk06102005@gmail.com",
     "phone": "+91 63854 79625",
     "github": "https://github.com/rohit06310",
     "leetcode": "https://leetcode.com",
-    "neetcodeSubmissions": "https://github.com/rohit",
+    "hackerrank": "https://www.hackerrank.com/profile/rohitk06102005",
     "linkedin": "https://linkedin.com/in/rohitk",
     "avatarUrl": "",
     "resumeUrl": "#contact"
   },
+  "resumes": [
+    {
+      "role": "Backend",
+      "url": "https://drive.google.com/file/d/1yOXju0qEly5dR94uWuKT33P94lOIPWBD/view?usp=drive_link"
+    },
+    {
+      "role": "AI Engineering",
+      "url": "https://drive.google.com/file/d/1QouocnjuB-M_RNQisZkRbU5-B7Qhh-OI/view?usp=drive_link"
+    },
+    {
+      "role": "QA",
+      "url": "https://drive.google.com/file/d/1RZBSQEPapicu8BBUUrNlTUNPO1wM7KJJ/view?usp=drive_link"
+    }
+  ],
   "keyMetrics": [
     {
       "value": "4+",
@@ -28,7 +42,7 @@
       "subtext": "RAG, Serverless & Testing"
     },
     {
-      "value": "100+",
+      "value": "150+",
       "label": "DSA Problems Solved",
       "subtext": "LeetCode & HackerRank"
     },
@@ -38,7 +52,7 @@
       "subtext": "Playwright, Pytest & Postman"
     },
     {
-      "value": "100%",
+      "value": "60%",
       "label": "Secrets Redacted",
       "subtext": "Zero Raw Credentials Stored"
     }
@@ -206,7 +220,7 @@
         "DBMS & SQL",
         "SDLC & STLC",
         "Agile / Scrum",
-        "100+ Problems Solved"
+        "150+ Problems Solved"
       ]
     }
   ],
@@ -228,6 +242,7 @@
     {
       "id": "webmind-rag",
       "number": "01",
+      "domain": "AI Fullstack",
       "title": "WebMind — RAG-Powered Website Chatbot",
       "category": "AI / GenAI & RAG",
       "badge": "Qwen 3.8 / Groq LLM",
@@ -284,8 +299,61 @@
       ]
     },
     {
-      "id": "logsentinel-serverless",
+      "id": "scientific-paper-agent",
       "number": "02",
+      "domain": "AI Fullstack",
+      "title": "Scientific Paper Agent — Autonomous Research Assistant",
+      "category": "AI Fullstack / Agentic Workflows",
+      "badge": "Multi-Step Tool Calling",
+      "badgeColor": "emerald",
+      "metrics": "arXiv & Semantic Scholar APIs · Autonomous PDF Parsing · Multi-Paper Q&A",
+      "description": "Autonomous research assistant agent that searches academic APIs (arXiv, Semantic Scholar), filters for the most relevant papers, downloads and parses full-text PDFs, and synthesizes summaries, cross-paper comparisons, and grounded answers.",
+      "tech": [
+        "Python",
+        "FastAPI",
+        "React",
+        "Tool Calling",
+        "arXiv API",
+        "Semantic Scholar API",
+        "PyPDF",
+        "Groq LLM API"
+      ],
+      "github": "https://github.com/rohit06310",
+      "liveDemo": null,
+      "highlights": [
+        "Queries external academic APIs (arXiv, Semantic Scholar) autonomously and ranks results by relevance with zero upfront dataset required.",
+        "Downloads and parses multi-page academic PDFs into structured sections for downstream LLM reasoning.",
+        "Chains multi-step tool-calling workflows to summarize findings, compare methodologies across papers, and answer follow-up questions.",
+        "Modular prompt and data-source adapter design allows instant adaptation to other domains such as law and finance."
+      ],
+      "pipeline": [
+        { "stage": "Research Query", "desc": "User submits topic, question, or comparison goal" },
+        { "stage": "Academic API Search", "desc": "Agent calls arXiv & Semantic Scholar APIs" },
+        { "stage": "Relevance Filter", "desc": "Ranks and selects the most relevant papers" },
+        { "stage": "PDF Download & Parse", "desc": "Fetches full PDFs and extracts structured text" },
+        { "stage": "Multi-Step Synthesis", "desc": "Summarizes, compares, and answers grounded questions" },
+        { "stage": "Fullstack UI", "desc": "Delivers structured insights and citations to client" }
+      ],
+      "architecture": {
+        "overview": "Agentic fullstack application pairing a FastAPI tool-orchestration backend with an interactive React frontend for literature discovery and Q&A.",
+        "dataFlow": "Research prompt -> external API tool calls (arXiv / Semantic Scholar) -> relevance ranking -> automated PDF fetch & parsing -> multi-step LLM synthesis -> structured summary & comparison response.",
+        "scalability": "Stateless API-driven retrieval requires no pre-indexed corpus; modular tool adapters make swapping academic APIs for legal or financial sources seamless."
+      },
+      "decisions": [
+        {
+          "decision": "Multi-step tool-calling pipeline over single-shot prompting",
+          "reason": "Chaining search, filtering, PDF extraction, and synthesis ensures answers are grounded in actual full-text papers rather than parametric memory."
+        },
+        {
+          "decision": "Live academic API fetching with zero upfront data",
+          "reason": "Eliminates stale local datasets and keeps research grounded in the latest published preprints and citations."
+        }
+      ]
+    },
+    {
+      "id": "logsentinel-serverless",
+      "number": "03",
+      "domain": "Backend & Cloud",
       "title": "LogSentinel — Event-Driven Serverless Anomaly Detection Pipeline",
       "category": "Cloud & Serverless / AI",
       "badge": "AWS Serverless (Mumbai)",
@@ -336,7 +404,8 @@
     },
     {
       "id": "vaultless-secrets",
-      "number": "03",
+      "number": "04",
+      "domain": "Backend & Cloud",
       "title": "VaultlessSecrets — Log Secrets Detection & Redaction Service",
       "category": "Security & Microservices",
       "badge": "100% Redaction Verified",
@@ -385,7 +454,8 @@
     },
     {
       "id": "e2e-testing-framework",
-      "number": "04",
+      "number": "05",
+      "domain": "QA Automation",
       "title": "Scalable E2E Automation Testing Framework",
       "category": "QA Automation & Testing",
       "badge": "50+ Cross-Browser Tests",
@@ -401,7 +471,7 @@
         "CI/CD",
         "Cross-Browser Testing"
       ],
-      "github": "https://github.com/rohit",
+      "github": "https://github.com/rohit06310",
       "liveDemo": null,
       "highlights": [
         "Architected an enterprise-style framework covering Login, Dashboard, User Management, Search, and Reports with reusable POM and custom locators.",
@@ -436,19 +506,51 @@
   ],
   "archivedProjects": [
     {
+      "id": "support-ticket-system",
+      "domain": "Backend & Cloud",
+      "category": "Backend & Workflow Automation",
+      "badge": "n8n + PostgreSQL",
+      "metrics": "30-Min SLA Monitoring · REST CRUD · Automated Alerts",
       "title": "Support Ticket Management and Automation System",
       "tech": ["n8n", "PostgreSQL", "REST API", "Postman", "SMTP"],
       "description": "Built REST API endpoints for ticket creation, retrieval, updates, deletion, and comment management. Automated 30-minute SLA monitoring via n8n to flag overdue tickets, send email notifications, and handle high-priority ticket assignments. Designed a relational PostgreSQL database and validated behavior with Postman.",
-      "github": "https://github.com/rohit"
+      "highlights": [
+        "Built REST API endpoints for ticket creation, retrieval, updates, deletion, and comment management.",
+        "Automated 30-minute SLA monitoring via n8n to flag overdue tickets and trigger SMTP email alerts.",
+        "Designed relational PostgreSQL schemas and validated end-to-end API workflows using Postman and SQL."
+      ],
+      "github": "https://github.com/rohit06310"
     },
     {
+      "id": "siet-hub-testing",
+      "domain": "QA Automation",
+      "category": "QA Automation & CI/CD",
+      "badge": "Playwright + Jira",
+      "metrics": "Regression Suite · GitHub Actions CI · Defect Lifecycle",
       "title": "SIET Hub Portal Testing",
       "tech": ["Python", "Playwright", "GitHub Actions", "Jira"],
       "description": "Performed comprehensive manual testing and documented defects in structured Excel reports. Managed defects across the Jira bug tracking lifecycle. Automated critical high-risk user flows into a Playwright regression suite in Python and integrated into GitHub Actions CI/CD to trigger automatically on new API deployments.",
-      "github": "https://github.com/rohit"
+      "highlights": [
+        "Executed manual test plans and documented reproducible defects with severity and expected vs. actual results.",
+        "Managed defect lifecycles in Jira from logged and assigned through fixed and verified/closed.",
+        "Automated high-risk user flows in a Python Playwright regression suite triggered on API deployments via GitHub Actions."
+      ],
+      "github": "https://github.com/rohit06310"
     }
   ],
   "experience": [
+    {
+      "role": "Prompt Engineering Research Intern",
+      "company": "Excelerate",
+      "period": "Feb 2026 – Mar 2026",
+      "type": "Remote Internship",
+      "location": "Remote",
+      "highlights": [
+        "Evaluated prompt structure and formatting across multiple LLM providers (OpenAI/GPT, Claude, and Groq/Llama) to understand how prompt design affects output quality and consistency across model families.",
+        "Conducted exploratory research rather than a single production deliverable; findings directly inform prompt design in production LLM systems such as RAG pipelines and automated analysis workflows.",
+        "Focus areas: Prompt Engineering and Large Language Models (LLM) cross-provider evaluation."
+      ]
+    },
     {
       "role": "Python Developer Intern",
       "company": "Cybernaut",
@@ -459,19 +561,6 @@
         "Developed and maintained scalable backend REST APIs and server-side business logic using Python, Django, and FastAPI.",
         "Built structured Postman collections and automated API validation workflows to verify request/response payloads, status codes, and edge cases.",
         "Collaborated with engineering teams in Agile sprints to debug backend endpoints, optimize database queries, and integrate CI/CD checks via GitHub Actions."
-      ]
-    },
-    {
-      "role": "QA Automation Trainee",
-      "company": "Cybernaut (Training Program)",
-      "period": "Feb 2025 – May 2025",
-      "type": "Training Program",
-      "location": "Remote",
-      "highlights": [
-        "Designed and executed 60+ manual test cases based on structured business requirements and sprint goals.",
-        "Built a Playwright-Python automation suite using Page Object Model (POM), increasing regression testing efficiency by 25%.",
-        "Developed data-driven test scripts using Pytest fixtures and assertions to validate complex edge cases.",
-        "Managed API testing with Postman, validating request-response payload structures and logging defects."
       ]
     }
   ],
@@ -514,7 +603,7 @@
     }
   ],
   "problemSolving": {
-    "leetcodeSolved": "200+",
+    "leetcodeSolved": "150+",
     "primaryLanguages": ["Python", "JavaScript", "SQL"],
     "focusAreas": [
       "Arrays & Hashing",
@@ -524,129 +613,6 @@
       "Two Pointers & Sliding Window"
     ],
     "leetcodeUrl": "https://leetcode.com",
-    "solutionsRepoUrl": "https://github.com/rohit"
-  },
-  "resumes": [
-    {
-      "id": "backend-ai",
-      "label": "Backend & AI/RAG Resume",
-      "roleTitle": "Backend Developer | AI/RAG & Serverless Engineer",
-      "pdfUrl": null,
-      "summary": "Backend Developer experienced in building scalable REST APIs, RAG AI pipelines, and event-driven serverless systems using Python, FastAPI, PostgreSQL, FAISS, Docker, and AWS (Lambda, S3, API Gateway, DynamoDB, SNS). Skilled in JWT/OAuth2 authentication, automated secrets redaction, headless web crawling, LLM API integration, and GitHub Actions CI/CD. Solved 200+ DSA problems on LeetCode and HackerRank.",
-      "experience": [
-        {
-          "role": "Python Developer Intern",
-          "company": "Cybernaut (Remote)",
-          "period": "Feb 2025 – May 2025",
-          "bullets": [
-            "Developed and maintained scalable backend REST APIs and server-side business logic using Python, Django, and FastAPI.",
-            "Built structured Postman collections and automated API validation workflows to verify request/response payloads, status codes, and edge cases.",
-            "Collaborated with engineering teams in Agile sprints to debug backend endpoints, optimize database queries, and integrate CI/CD checks via GitHub Actions."
-          ]
-        }
-      ],
-      "projects": [
-        {
-          "title": "WebMind — RAG-Powered Website Chatbot",
-          "stack": "Python · FastAPI · Uvicorn · Playwright · BeautifulSoup · PyPDF · FAISS · Groq API · JWT · React",
-          "bullets": [
-            "Engineered an end-to-end RAG backend pipeline that crawls target websites via headless Playwright, extracts clean text from HTML/PDF/JSON, splits content into overlapping sliding-window chunks, generates embeddings (Sentence-Transformers all-MiniLM-L6-v2), and indexes vectors in FAISS.",
-            "Built FastAPI endpoints integrated with the Groq LLM API (qwen/qwen3.8-27b) to generate grounded answers strictly from retrieved page context with exact source URL citations.",
-            "Implemented JWT token authentication, multi-knowledge-base and conversation management APIs, and NDJSON streaming endpoints for real-time crawling and indexing progress."
-          ]
-        },
-        {
-          "title": "LogSentinel — Event-Driven Serverless Anomaly Detection Pipeline",
-          "stack": "AWS Lambda · S3 · API Gateway · DynamoDB · SNS · Python · Groq LLM API",
-          "bullets": [
-            "Built and verified end-to-end on AWS (Mumbai) an event-driven log monitoring pipeline where Amazon S3 uploads trigger a processor Lambda that sends sanitized logs to the Groq LLM API to detect anomalies, persists analysis records in DynamoDB, and triggers Amazon SNS email alerts.",
-            "Exposed a public REST read API via Amazon API Gateway and a dedicated reader Lambda function to fetch saved analysis results from DynamoDB.",
-            "Embedded the VaultlessSecrets redaction module directly into the processor Lambda so sensitive credentials are masked prior to external Groq API calls and database writes."
-          ]
-        },
-        {
-          "title": "VaultlessSecrets — Log Secrets Detection & Redaction Service",
-          "stack": "Python · FastAPI · Swagger/OpenAPI · AWS Lambda",
-          "bullets": [
-            "Built as a standalone FastAPI service featuring an /ingest endpoint and Swagger/OpenAPI docs, then refactored into modular detection rules (detectors.py) and a reusable redact() function deployed inside LogSentinel's Lambda.",
-            "Scans log lines for sensitive patterns including three-part JWT tokens and AWS access key IDs, replacing matches with [REDACTED] placeholders and tracking secrets_redacted counts in DynamoDB.",
-            "Validated with synthetic credential payloads: 2 of 2 injected secrets were redacted before Groq inference with zero raw secrets persisted in DynamoDB."
-          ]
-        }
-      ],
-      "skills": [
-        { "group": "Backend & APIs", "items": ["FastAPI", "Django", "Flask", "RESTful APIs", "Swagger / OpenAPI", "SQLAlchemy", "Alembic", "Serverless Architecture"] },
-        { "group": "AI / RAG", "items": ["RAG Pipelines", "FAISS", "Sentence-Transformers", "Groq API", "Uvicorn"] },
-        { "group": "Databases & Storage", "items": ["PostgreSQL", "AWS DynamoDB", "MongoDB", "Supabase", "AWS S3"] },
-        { "group": "Cloud & Security", "items": ["AWS Lambda", "API Gateway", "SNS", "Docker", "GitHub Actions", "JWT", "OAuth2", "Fernet Encryption"] }
-      ],
-      "certifications": [
-        "Python Developer Certification (March 2025)",
-        "Career Essentials in Generative AI — Microsoft & LinkedIn (Jan 2026)",
-        "NPTEL Python for Data Science, Elite Certification — IIT Madras (March 2025)"
-      ]
-    },
-    {
-      "id": "qa-automation",
-      "label": "QA Automation Resume",
-      "roleTitle": "QA Automation Engineer | Playwright, Pytest & CI/CD",
-      "pdfUrl": null,
-      "summary": "QA Automation Engineer skilled in building scalable Playwright + Pytest frameworks, REST API testing, and CI/CD pipelines with GitHub Actions. Experienced in automating end-to-end workflows with n8n and webhook integrations. Delivered 3 production-style automation projects with 90+ automated test cases, reducing regression testing time from hours to minutes. Solved 200+ DSA problems on LeetCode and HackerRank.",
-      "experience": [
-        {
-          "role": "QA Automation Trainee",
-          "company": "Cybernaut (Training Program · Remote)",
-          "period": "Feb 2025 – May 2025",
-          "bullets": [
-            "Designed and executed 60+ manual test cases based on structured business requirements and sprint goals.",
-            "Built a Playwright-Python automation suite using Page Object Model (POM), increasing regression testing efficiency by 25%.",
-            "Developed data-driven test scripts using Pytest fixtures and assertions to validate complex edge cases.",
-            "Managed API testing with Postman, validating request-response payload structures and logging defects."
-          ]
-        }
-      ],
-      "projects": [
-        {
-          "title": "Scalable E2E Automation Testing Framework",
-          "stack": "Playwright · Pytest · POM · GitHub Actions CI/CD",
-          "bullets": [
-            "Architected an enterprise-style framework covering Login, Dashboard, User Management, Search, and Reports, with a reusable POM, custom locators, and visual snapshot testing.",
-            "Designed CSV-driven data tests executing 50+ localized variations across Chromium, Firefox, and WebKit.",
-            "Built GitHub Actions pipelines (YAML workflows) triggered on push and pull requests: dependency install, parallel cross-browser test jobs, and automated HTML reports with failure screenshots published as build artifacts."
-          ]
-        },
-        {
-          "title": "Support Ticket Management and Automation System",
-          "stack": "n8n · PostgreSQL · REST API · Postman · SMTP",
-          "bullets": [
-            "Built REST API endpoints for ticket creation, retrieval, updates, deletion, and comment management.",
-            "Automated 30-minute SLA monitoring to flag overdue tickets and send email notifications.",
-            "Implemented high-priority ticket alerts, automatic ticket assignment, and notification tracking.",
-            "Designed a relational PostgreSQL database and tested API behavior and automation workflows using Postman and SQL."
-          ]
-        },
-        {
-          "title": "SIET Hub Portal Testing",
-          "stack": "Python · Playwright · GitHub Actions · Jira",
-          "bullets": [
-            "Performed manual testing of the portal and documented defects in structured Excel bug reports with steps to reproduce, severity, and expected vs. actual results.",
-            "Set up Jira for bug tracking, managing defects through their lifecycle (logged → assigned → fixed → verified/closed).",
-            "Identified critical test cases and automated them as a Playwright regression suite in Python integrated into GitHub Actions CI/CD."
-          ]
-        }
-      ],
-      "skills": [
-        { "group": "Testing", "items": ["Manual Testing", "API Testing", "Playwright", "Pytest", "Regression", "Smoke", "Functional Testing", "POM"] },
-        { "group": "Programming & DB", "items": ["Python", "JavaScript", "SQL", "PostgreSQL", "MongoDB"] },
-        { "group": "Automation & CI/CD", "items": ["GitHub Actions (YAML)", "n8n Workflow Automation", "Webhooks", "Git", "GitHub"] },
-        { "group": "Tools & Concepts", "items": ["Postman", "Jira", "VS Code", "Linux", "REST APIs", "SDLC", "STLC", "Agile"] }
-      ],
-      "certifications": [
-        "Automation in Software Testing — Great Learning",
-        "Python Developer Certification (March 2025)",
-        "Career Essentials in Generative AI — Microsoft & LinkedIn (Jan 2026)",
-        "NPTEL Python for Data Science (Elite) — IIT Madras (March 2025)"
-      ]
-    }
-  ]
+    "solutionsRepoUrl": "https://github.com/rohit06310"
+  }
 }

@@ -9,7 +9,6 @@ import Competencies from './components/Competencies';
 import Projects from './components/Projects';
 import SkillsMatrix from './components/SkillsMatrix';
 import ExperienceEducation from './components/ExperienceEducation';
-import Resumes from './components/Resumes';
 import LeetCodeStrip from './components/LeetCodeStrip';
 import Footer from './components/Footer';
 
@@ -30,7 +29,6 @@ export default function App() {
           <Projects />
           <SkillsMatrix />
           <ExperienceEducation />
-          <Resumes />
           <LeetCodeStrip />
         </main>
         <Footer />
