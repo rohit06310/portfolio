@@ -4,7 +4,7 @@ import { portfolioData } from '../data/portfolioData';
 
 const ROLE_ICONS = {
   Backend: Server,
-  'AI Engineering': Sparkles,
+  'AI-Fullstack Engineering': Sparkles,
   QA: FlaskConical,
 };
 

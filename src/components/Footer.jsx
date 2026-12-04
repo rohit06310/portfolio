@@ -31,7 +31,7 @@ export default function Footer() {
           </div>
 
           <h2 className="m-0 font-display text-[clamp(2.1rem,4.5vw,3.35rem)] font-bold leading-[1.1] tracking-[-0.03em] text-ink">
-            Looking for a Backend, AI, or QA Automation engineer?
+            Looking for a Backend, AI-Fullstack, or QA Automation engineer?
           </h2>
 
           <p className="mt-5 mb-0 text-base sm:text-lg leading-relaxed text-slate max-w-[40rem]">

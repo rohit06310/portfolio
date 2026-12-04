@@ -58,7 +58,7 @@ export default function Navbar() {
               {personal.shortName}
             </span>
             <span className="text-[0.75rem] text-slate font-medium leading-tight">
-              Backend & AI
+              Backend & AI-Fullstack
             </span>
           </div>
         </a>

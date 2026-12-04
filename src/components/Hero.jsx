@@ -154,7 +154,7 @@ export default function Hero() {
                 <div className="my-4 space-y-2.5 font-mono text-xs">
                   <div className="flex items-center justify-between text-slate">
                     <span>Tracks</span>
-                    <span className="text-ink font-semibold">Backend · AI · QA</span>
+                    <span className="text-ink font-semibold">Backend · AI-Fullstack · QA</span>
                   </div>
                   <div className="flex items-center justify-between text-slate">
                     <span>Primary</span>
